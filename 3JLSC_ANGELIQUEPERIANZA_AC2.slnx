@@ -2,4 +2,8 @@
   <Project Path="3JLSC_ANGELIQUEPERIANZA_AC2/3JLSC_ANGELIQUEPERIANZA_AC2.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="15dfce81-d1cc-4b87-8aa8-21ea2ce1ebd8">
     <Build Project="false" />
   </Project>
+  <Project Path="3JLSC_Practica21_A_PERIANZA/3JLSC_Practica21_A_PERIANZA.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="44ed738d-daca-4d59-9a40-5417c9c2be72">
+    <Build Project="false" />
+  </Project>
+  <Project Path="3JLSC_Practica2_1_A_Perianza/3JLSC_Practica2_1_A_Perianza.vcxproj" Id="956a86fe-d038-4000-8937-1f385cc02b1a" />
 </Solution>
